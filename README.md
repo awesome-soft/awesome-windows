@@ -93,6 +93,7 @@ A curated list of awesome software for Windows.
 * [Photoshop](https://www.photoshop.com/) - Adobe Photoshop software is the industry standard in digital imaging and is used worldwide for design, photography, video editing and more.
 * [FontForge](http://fontforge.github.io/) - Free, open-source font editor.
 * [Axure RP 8](http://www.axure.com/) - Prototypes, specifications and diagrams in one tool.
+* [Kite (kite.new)](https://kite.new) - Agent-first design tool where humans and AI agents edit the same HTML/CSS canvas; hosted MCP server.
 
 ## UML
 * [XMind](https://www.xmind.net/) - XMind is designed to generate ideas, inspire creativity, make your thoughts from disorder to order, bring you efficiency both in work and life.
